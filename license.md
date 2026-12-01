@@ -264,4 +264,4 @@ whole thing is rebuilt each patch anyway, that difference is small.
 
 ---
 
-*lethal-company-enhancer-pack · Updated 2026-11-29 · Shared under the MIT License*
+*lethal-company-enhancer-pack · Updated 2026-12-01 · Shared under the MIT License*
